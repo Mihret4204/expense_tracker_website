@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #172036;
+  --color-muted: #667085;
+  --color-brand: #5746e8;
+  --color-brand-dark: #4634d3;
+  --color-surface: #f7f8fc;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-surface); color: var(--color-ink); }
+button, input, select, textarea { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #a9a1ff; outline-offset: 2px; }
+::selection { background: #dedbff; color: #251c77; }
